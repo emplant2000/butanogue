@@ -1,27 +1,26 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <meta name="theme-color" content="#090b18">
-  <meta name="description" content="A neon-soaked arcade arena. Survive the swarm.">
-  <title>Neon Dive — Arcade</title>
+  <meta name="theme-color" content="#18251d">
+  <meta name="description" content="泥沼郷でトンボを振るい、ブタたちと追いかけっこ。トリュフの狂喜を生き延びろ。">
+  <title>ブタ農具 — 泥沼郷のトンボ使い</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <main class="cabinet">
-    <header class="topline"><span class="brand">BUTANOGUE <i>ARCADE SYSTEMS</i></span><span class="live"><b></b> INSERT COIN · PRESS ENTER</span></header>
-    <section class="screen-wrap" aria-label="Neon Dive arcade game">
-      <canvas id="game" width="960" height="640" aria-label="Neon Dive game canvas"></canvas>
-      <div class="scanlines" aria-hidden="true"></div>
-      <div class="screen-shine" aria-hidden="true"></div>
+    <header class="topline"><span class="brand">ブタ農具 <i>泥沼郷・田畑遊戯録</i></span><span class="live"><b></b> 泥沼郷の祭りはじまり</span></header>
+    <section class="screen-wrap" aria-label="泥沼郷のアーケードゲーム">
+      <canvas id="game" width="960" height="640" aria-label="トンボ使いとブタたちのゲーム画面"></canvas>
+      <div class="scanlines" aria-hidden="true"></div><div class="screen-shine" aria-hidden="true"></div>
     </section>
-    <div class="underbar"><span>1P <strong id="score">000000</strong></span><span>HI <strong id="hiscore">000000</strong></span><span>WAVE <strong id="wave">01</strong></span><span class="sound-toggle"><button id="sound" aria-label="Toggle sound">♪ SOUND ON</button></span></div>
-    <section class="touch-controls" aria-label="Touch controls">
-      <div class="dpad"><button data-key="ArrowUp" aria-label="Move up">▲</button><div><button data-key="ArrowLeft" aria-label="Move left">◀</button><button data-key="ArrowDown" aria-label="Move down">▼</button><button data-key="ArrowRight" aria-label="Move right">▶</button></div></div>
-      <div class="action-pad"><button id="touch-fire">FIRE</button><button id="touch-bomb">NOVA</button></div>
+    <div class="underbar"><span>えんぶ <strong id="score">000000</strong></span><span>むら一番 <strong id="hiscore">000000</strong></span><span>祭り <strong id="wave">01</strong></span><span class="sound-toggle"><button id="sound" aria-label="音の切り替え">♪ 音あり</button></span></div>
+    <section class="touch-controls" aria-label="タッチ操作">
+      <div class="dpad"><button data-key="ArrowUp" aria-label="上へ">▲</button><div><button data-key="ArrowLeft" aria-label="左へ">◀</button><button data-key="ArrowDown" aria-label="下へ">▼</button><button data-key="ArrowRight" aria-label="右へ">▶</button></div></div>
+      <div class="action-pad"><button id="touch-swing">トンボ</button><button id="touch-guard">受け流し</button></div>
     </section>
-    <footer><span>MOVE <kbd>WASD</kbd> / <kbd>ARROWS</kbd> <span class="sep">·</span> AIM <kbd>MOUSE</kbd> <span class="sep">·</span> FIRE <kbd>CLICK</kbd>/<kbd>SPACE</kbd> <span class="sep">·</span> NOVA <kbd>SHIFT</kbd></span><span>BUILT FOR THE NEXT LIFE <b>♥</b></span></footer>
+    <footer><span>うごく <kbd>WASD</kbd>/<kbd>矢印</kbd> <span class="sep">·</span> ふる <kbd>SPACE</kbd>/<kbd>クリック</kbd> <span class="sep">·</span> 受け流し <kbd>SHIFT</kbd></span><span>追うも追われるも、同じ田畑。 <b>✿</b></span></footer>
   </main>
   <script src="/game.js" defer></script>
 </body>

@@ -1,17 +1,23 @@
-# Neon Dive
+# ブタ農具 — 泥沼郷のトンボ使い
 
-A complete, browser-playable neon arena shooter built with a tiny custom 2D canvas sprite engine. No build step, game-engine download, or external game assets are required; Vercel serves the static files directly.
+人とブタが田畑を分かち合う奇妙な農村世界「泥沼郷」を舞台にした、ブラウザーで遊べる2Dキャンバス・アーケードアクションです。外部ゲームエンジンや画像素材は不要。静的ファイルとしてそのままVercelへデプロイできます。
 
-## Run locally
+## 遊び方
 
-Open `index.html` in a browser, or serve this directory with any static web server. Deploy the repository to Vercel with the default static-site settings.
+- **移動：** WASD または矢印キー
+- **トンボを振る：** Space またはクリック（ブタを押し返し、追い払う）
+- **受け流し：** Shift（短い構え。赤い目の突進に合わせよう）
+- **音：** 画面の「音あり」ボタンで切り替え。音は最初の操作後に鳴ります
+- **スマートフォン：** 画面下の方向ボタンとアクションボタン
 
-## Play
+## 泥沼郷の決まり
 
-- **Move:** WASD or arrow keys
-- **Aim:** mouse (keyboard movement aims in your travel direction until mouse aim is used)
-- **Fire:** click/hold, Space, or the on-screen FIRE button
-- **Nova:** Shift or the on-screen NOVA button (one charge; earn another each sector)
-- **Sound:** toggle in the HUD; audio is synthesized in-browser and begins after your first interaction
+トンボは長い柄の農具であり、人とブタの古い契約のしるし。振るえばブタは逃げ、使いすぎれば敵意を煽ります。田畑に時折現れるトリュフをブタが掘り当てると「トリュフの狂喜」が始まり、巨大化して突進してきます。トンボの一撃は狂喜を止められません。突進を受け流して、力が尽きるのを待ちましょう。
 
-Survive increasingly dense waves, collect repair orbs, and chase your local high score. The square-wave/pulse/sawtooth synth and noise bursts are original Web Audio effects inspired by the punchy character of classic arcade PSG sound, with no sampled game audio.
+祭りは28秒ごとに次の番へ進み、四番ごとに強いブタ「泥王ブヒ丸」が現れます。ブタを追い払って記録を伸ばし、トリュフを追うブタから逃げ、田畑の契りを守りましょう。高得点はこの端末のブラウザーに保存されます。
+
+## ローカル実行・公開
+
+`index.html`をブラウザーで開くか、このディレクトリを任意の静的Webサーバーで配信してください。Vercelではリポジトリをインポートし、静的サイトの既定設定でデプロイできます。サーバー側処理やビルド手順はありません。
+
+効果音はWeb Audio APIでその場で合成するオリジナルの矩形波・三角波・ノイズです。古典アーケードのPSGサウンドの勢いに着想を得ていますが、既存ゲームの音源は使用していません。
